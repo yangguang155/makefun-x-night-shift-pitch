@@ -34,3 +34,6 @@ Offline, standard library only.
   10/10, beating every decoy (generic 0/10, pun 1/10, strong 4/10).
   Five mutation variants were then blind-judged against the original
   and the strong benchmark (21 pairs); the dialogue variant won 6/6.
+- Editor revision (2026-12-25): re-checked the final line at 90
+  characters, one line, no trailing newline in the written entry;
+  the tagline itself is unchanged from the judged final.
